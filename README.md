@@ -6,3 +6,5 @@ Files created:
 - index.html — The tribute webpage
 - styles.css — Styling for the page
 - images/ — `lewis.jpg`
+
+Download the files and run the html file on your browser
